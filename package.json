@@ -1,0 +1,37 @@
+{
+  "name": "raybound",
+  "version": "0.1.0",
+  "description": "WebGPU ray intersections for compact particle fields",
+  "type": "module",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": "./dist/index.js",
+    "./three": "./dist/three.js"
+  },
+  "files": ["dist"],
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json && vite build",
+    "dev": "vite --host localhost",
+    "preview": "vite preview --host localhost",
+    "check": "tsc --noEmit",
+    "test": "tsx --test tests/*.test.ts",
+    "prepack": "tsc -p tsconfig.build.json"
+  },
+  "peerDependencies": {
+    "three": ">=0.187.0 <0.188.0"
+  },
+  "peerDependenciesMeta": {
+    "three": { "optional": true }
+  },
+  "dependencies": {
+    "@webgpu/types": "^0.1.74"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "@types/three": "^0.187.0",
+    "three": "^0.187.0",
+    "tsx": "^4.23.16",
+    "typescript": "~5.9.3",
+    "vite": "^6.4.6"
+  }
+}

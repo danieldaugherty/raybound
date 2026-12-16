@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="theme-color" content="#10181e">
+    <link rel="icon" href="data:,">
+    <title>Raybound · Particle intersections</title>
+    <script type="module" src="/demo/main.ts"></script>
+  </head>
+  <body>
+    <header class="masthead">
+      <div class="brand"><span class="mark" aria-hidden="true"></span>Raybound</div>
+      <span class="masthead-note">WebGPU intersection demo</span>
+    </header>
+    <main>
+      <div class="intro">
+        <h1>Particle intersections</h1>
+        <p>Trace the first surface hit through an overlapping particle field. Compare a slope-capped quadratic step with a slope-only baseline on identical camera rays.</p>
+      </div>
+      <div class="workspace">
+        <section class="viewport-panel" aria-label="Particle scene">
+          <div class="panel-toolbar">
+            <span class="scene-title">Interlaced rings</span>
+            <label>Camera
+              <select id="camera" disabled>
+                <option value="0">Front</option>
+                <option value="1">Oblique</option>
+                <option value="2">Edge</option>
+              </select>
+            </label>
+          </div>
+          <div class="viewport">
+            <canvas id="scene" aria-label="Ray-traced surface of two interlaced particle rings"></canvas>
+            <div id="viewport-message" class="viewport-message">Initializing WebGPU</div>
+          </div>
+          <div class="panel-toolbar viewport-footer">
+            <label>Display
+              <select id="method" disabled>
+                <option value="quadratic">Quadratic</option>
+                <option value="slope">Slope baseline</option>
+              </select>
+            </label>
+            <span class="legend"><span aria-hidden="true"></span>Unresolved ray</span>
+          </div>
+        </section>
+        <section class="report" aria-labelledby="report-heading">
+          <div class="report-header">
+            <h2 id="report-heading">Comparison</h2>
+            <button type="button" id="run" disabled>Run comparison</button>
+          </div>
+          <p class="scene-info" id="scene-info"></p>
+          <table>
+            <thead>
+              <tr><th scope="col">Metric</th><th scope="col">Quadratic</th><th scope="col">Slope</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Intersection</th><td id="quadratic-intersection">—</td><td id="slope-intersection">—</td></tr>
+              <tr><th scope="row">Full frame</th><td id="quadratic-frame">—</td><td id="slope-frame">—</td></tr>
+              <tr class="divider"><th scope="row">False hits / misses</th><td id="quadratic-disagreements">—</td><td id="slope-disagreements">—</td></tr>
+              <tr><th scope="row">Max distance error</th><td id="quadratic-max">—</td><td id="slope-max">—</td></tr>
+              <tr><th scope="row">RMS distance error</th><td id="quadratic-rms">—</td><td id="slope-rms">—</td></tr>
+              <tr><th scope="row">Disjoint hit brackets</th><td id="quadratic-brackets">—</td><td id="slope-brackets">—</td></tr>
+              <tr><th scope="row">Unresolved rays</th><td id="quadratic-unresolved">—</td><td id="slope-unresolved">—</td></tr>
+            </tbody>
+          </table>
+          <p class="timing-caption" id="timing-caption">Timings appear after the warm-up and measured frames.</p>
+          <div id="status" class="run-status" role="status" aria-live="polite"></div>
+        </section>
+      </div>
+      <section class="notes" aria-label="Measurement details">
+        <div>
+          <h2>Intersection methods</h2>
+          <p>Both methods project particle supports and search two-radius windows. The quadratic step adds a curvature bound to the baseline’s slope bound.</p>
+        </div>
+        <div>
+          <h2>Accuracy check</h2>
+          <p>The binary64 reference searches front to back using peak and curvature bounds. Distance errors are in world units, and disagreements count resolved hit/miss pairs.</p>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
