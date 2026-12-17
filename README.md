@@ -16,22 +16,28 @@ In the oblique view, GPU frame time dropped from **26.41 ms to 1.43 ms**, includ
 
 ### macOS · Apple M1 Pro
 
-[![macOS Safari benchmark. Ray intersections were 18.37× faster and GPU frames were 17.26× faster.](docs/diagrams/macos-safari-performance.svg)](docs/macos-gpu-results.md)
+#### Chrome 159 on macOS
+
+[![macOS Chrome benchmark. Ray intersections were 17.77× faster and GPU frames were 15.78× faster.](docs/diagrams/macos-chrome-performance.svg)](docs/macos-gpu-results.md#chrome-159)
+
+<details>
+<summary><strong>View two more macOS charts</strong> · Firefox 162 and Safari 26.5</summary>
+
+#### Firefox 162 on macOS
+
+![macOS Firefox benchmark. Ray intersections were 13.69× faster and GPU frames were 13.00× faster.](docs/diagrams/macos-firefox-performance.svg)
+
+#### Safari 26.5 on macOS
+
+![macOS Safari benchmark. Ray intersections were 18.37× faster and GPU frames were 17.26× faster.](docs/diagrams/macos-safari-performance.svg)
+
+</details>
 
 | Browser | Intersection speedup | GPU frame speedup |
 | --- | ---: | ---: |
 | [Chrome 159](docs/diagrams/macos-chrome-performance.svg) | 17.77× | 15.78× |
 | [Firefox 162](docs/diagrams/macos-firefox-performance.svg) | 13.69× | 13.00× |
 | [Safari 26.5](docs/diagrams/macos-safari-performance.svg) | 18.37× | 17.26× |
-
-<details>
-<summary>Chrome and Firefox charts on macOS</summary>
-
-![macOS Chrome benchmark. Ray intersections were 17.77× faster and GPU frames were 15.78× faster.](docs/diagrams/macos-chrome-performance.svg)
-
-![macOS Firefox benchmark. Ray intersections were 13.69× faster and GPU frames were 13.00× faster.](docs/diagrams/macos-firefox-performance.svg)
-
-</details>
 
 [macOS timings, accuracy results, and raw measurements](docs/macos-gpu-results.md)
 
