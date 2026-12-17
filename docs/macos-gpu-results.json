@@ -1,0 +1,137 @@
+[
+  {
+    "browser": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+    "view": 0,
+    "status": "Reference found 36,073 hits and 0 unresolved rays.",
+    "rows": [
+      "Intersection\t0.52 ms\t9.24 ms",
+      "Full frame\t0.59 ms\t9.31 ms",
+      "False hits / misses\t0 / 0\t0 / 0",
+      "Max distance error\t1.05e-4\t1.04e-4",
+      "RMS distance error\t8.36e-5\t5.01e-5",
+      "Disjoint hit brackets\t0\t0",
+      "Unresolved rays\t0\t1"
+    ],
+    "timing": "Median of 7 GPU timings. Full frame spans intersection through Three.js canvas output."
+  },
+  {
+    "browser": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+    "view": 1,
+    "status": "Reference found 31,853 hits and 0 unresolved rays.",
+    "rows": [
+      "Intersection\t1.11 ms\t29.03 ms",
+      "Full frame\t1.18 ms\t29.10 ms",
+      "False hits / misses\t0 / 0\t0 / 0",
+      "Max distance error\t1.05e-4\t1.04e-4",
+      "RMS distance error\t8.29e-5\t5.51e-5",
+      "Disjoint hit brackets\t0\t0",
+      "Unresolved rays\t0\t4"
+    ],
+    "timing": "Median of 7 GPU timings. Full frame spans intersection through Three.js canvas output."
+  },
+  {
+    "browser": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+    "view": 2,
+    "status": "Reference found 27,777 hits and 0 unresolved rays.",
+    "rows": [
+      "Intersection\t1.31 ms\t15.53 ms",
+      "Full frame\t1.44 ms\t15.60 ms",
+      "False hits / misses\t0 / 0\t0 / 0",
+      "Max distance error\t1.05e-4\t1.03e-4",
+      "RMS distance error\t8.38e-5\t5.84e-5",
+      "Disjoint hit brackets\t0\t0",
+      "Unresolved rays\t4\t9"
+    ],
+    "timing": "Median of 7 GPU timings. Full frame spans intersection through Three.js canvas output."
+  },
+  {
+    "browser": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:162.0) Gecko/20100101 Firefox/162.0",
+    "view": 0,
+    "status": "Reference found 36,073 hits and 0 unresolved rays.",
+    "rows": [
+      "Intersection\t2.27 ms\t14.84 ms",
+      "Full frame\t4.03 ms\t20.61 ms",
+      "False hits / misses\t0 / 0\t0 / 0",
+      "Max distance error\t1.05e-4\t1.04e-4",
+      "RMS distance error\t8.36e-5\t5.01e-5",
+      "Disjoint hit brackets\t0\t0",
+      "Unresolved rays\t0\t1"
+    ],
+    "timing": "Median of 7 GPU timings. Full frame spans intersection through Three.js canvas output."
+  },
+  {
+    "browser": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:162.0) Gecko/20100101 Firefox/162.0",
+    "view": 1,
+    "status": "Reference found 31,853 hits and 0 unresolved rays.",
+    "rows": [
+      "Intersection\t1.90 ms\t38.87 ms",
+      "Full frame\t2.24 ms\t38.98 ms",
+      "False hits / misses\t0 / 0\t0 / 0",
+      "Max distance error\t1.05e-4\t1.04e-4",
+      "RMS distance error\t8.29e-5\t5.51e-5",
+      "Disjoint hit brackets\t0\t0",
+      "Unresolved rays\t0\t4"
+    ],
+    "timing": "Median of 7 GPU timings. Full frame spans intersection through Three.js canvas output."
+  },
+  {
+    "browser": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:162.0) Gecko/20100101 Firefox/162.0",
+    "view": 2,
+    "status": "Reference found 27,777 hits and 0 unresolved rays.",
+    "rows": [
+      "Intersection\t1.72 ms\t23.55 ms",
+      "Full frame\t1.82 ms\t23.66 ms",
+      "False hits / misses\t0 / 0\t0 / 0",
+      "Max distance error\t1.05e-4\t1.03e-4",
+      "RMS distance error\t8.38e-5\t5.84e-5",
+      "Disjoint hit brackets\t0\t0",
+      "Unresolved rays\t4\t9"
+    ],
+    "timing": "Median of 7 GPU timings. Full frame spans intersection through Three.js canvas output."
+  },
+  {
+    "browser": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.5 Safari/605.1.15",
+    "view": 0,
+    "status": "Reference found 36,073 hits and 0 unresolved rays.",
+    "rows": [
+      "Intersection\t0.65 ms\t9.46 ms",
+      "Full frame\t0.76 ms\t9.58 ms",
+      "False hits / misses\t0 / 0\t0 / 0",
+      "Max distance error\t1.05e-4\t1.04e-4",
+      "RMS distance error\t8.36e-5\t5.01e-5",
+      "Disjoint hit brackets\t0\t0",
+      "Unresolved rays\t0\t1"
+    ],
+    "timing": "Median of 7 GPU timings. Full frame spans intersection through Three.js canvas output."
+  },
+  {
+    "browser": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.5 Safari/605.1.15",
+    "view": 1,
+    "status": "Reference found 31,853 hits and 0 unresolved rays.",
+    "rows": [
+      "Intersection\t1.34 ms\t37.63 ms",
+      "Full frame\t1.44 ms\t37.73 ms",
+      "False hits / misses\t0 / 0\t0 / 0",
+      "Max distance error\t1.05e-4\t1.04e-4",
+      "RMS distance error\t8.29e-5\t5.51e-5",
+      "Disjoint hit brackets\t0\t0",
+      "Unresolved rays\t0\t4"
+    ],
+    "timing": "Median of 7 GPU timings. Full frame spans intersection through Three.js canvas output."
+  },
+  {
+    "browser": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.5 Safari/605.1.15",
+    "view": 2,
+    "status": "Reference found 27,777 hits and 0 unresolved rays.",
+    "rows": [
+      "Intersection\t0.99 ms\t18.19 ms",
+      "Full frame\t1.06 ms\t18.30 ms",
+      "False hits / misses\t0 / 0\t0 / 0",
+      "Max distance error\t1.05e-4\t1.03e-4",
+      "RMS distance error\t8.38e-5\t5.84e-5",
+      "Disjoint hit brackets\t0\t0",
+      "Unresolved rays\t4\t9"
+    ],
+    "timing": "Median of 7 GPU timings. Full frame spans intersection through Three.js canvas output."
+  }
+]

@@ -4,6 +4,37 @@ Raybound is an open-source graphics library in development for rendering with ex
 
 The first implementation traces rays against an implicit surface formed by overlapping particles with equal radii and compact support. It includes a TypeScript WebGPU API, WGSL intersection kernels, a Three.js adapter, and a browser comparison against a slope-only GPU baseline and an independent binary64 CPU reference.
 
+## WebGPU performance
+
+Raybound’s quadratic method traced intersections **13.69× to 18.37× faster** across the four tested browser and hardware combinations. Each speedup compares the quadratic and slope-only methods in the 326-particle demo and takes the median across three views.
+
+### Windows · NVIDIA Tesla T4
+
+[![Windows Chrome benchmark. Ray intersections were 17.28× faster and GPU frames were 6.85× faster.](docs/diagrams/windows-chrome-performance.svg)](docs/windows-gpu-results.md)
+
+In the oblique view, GPU frame time dropped from **26.41 ms to 1.43 ms**, including Three.js canvas output. [Windows timings and accuracy results](docs/windows-gpu-results.md)
+
+### macOS · Apple M1 Pro
+
+[![macOS Safari benchmark. Ray intersections were 18.37× faster and GPU frames were 17.26× faster.](docs/diagrams/macos-safari-performance.svg)](docs/macos-gpu-results.md)
+
+| Browser | Intersection speedup | GPU frame speedup |
+| --- | ---: | ---: |
+| [Chrome 159](docs/diagrams/macos-chrome-performance.svg) | 17.77× | 15.78× |
+| [Firefox 162](docs/diagrams/macos-firefox-performance.svg) | 13.69× | 13.00× |
+| [Safari 26.5](docs/diagrams/macos-safari-performance.svg) | 18.37× | 17.26× |
+
+<details>
+<summary>Chrome and Firefox charts on macOS</summary>
+
+![macOS Chrome benchmark. Ray intersections were 17.77× faster and GPU frames were 15.78× faster.](docs/diagrams/macos-chrome-performance.svg)
+
+![macOS Firefox benchmark. Ray intersections were 13.69× faster and GPU frames were 13.00× faster.](docs/diagrams/macos-firefox-performance.svg)
+
+</details>
+
+[macOS timings, accuracy results, and raw measurements](docs/macos-gpu-results.md)
+
 ## Run the demo
 
 ```sh
@@ -101,7 +132,7 @@ For the field `f = ½ − summed contribution`, a particle contributes a slope f
 
 WGSL evaluates the field in binary32 with numerical slack and outward padding. The bounds argument assumes real arithmetic, and the demo measures the floating-point results against a binary64 reference. When the solver detects insufficient progress, an ambiguous contact, or an exhausted work budget, it reports an unresolved ray. Near tangencies and scenes where the requested tolerance approaches the spacing of representable ray distances warrant checking the reference. The library operates on CPU-transformed, binary32 camera-relative inputs.
 
-The sibling research directory describes the original [particle experiments](../research/tracing/particles.md) and [derivative-bound derivation](../research/tracing/README.md). Raybound adapts the solver to tiled WebGPU traversal. The research’s published Segment Tracing timing comparison used its own C++ driver and workload.
+In the sibling research directory, `tracing/particles.md` describes the original particle experiments and `tracing/README.md` explains the derivative bounds. Raybound adapts the solver to tiled WebGPU traversal. The research’s published Segment Tracing timing comparison used its own C++ driver and workload.
 
 ## Verify
 

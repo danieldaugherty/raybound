@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630"><title>Raybound WebGPU performance against slope-only tracing</title>
+<rect x="0" y="0" width="1200" height="630" fill="#0a1221"/>
+<path d="M44 30 l18 -0 h20" stroke="#54efd0" stroke-width="4" fill="none"/>
+<path d="M44 40 l18 -5 h20" stroke="#54efd0" stroke-width="4" fill="none"/>
+<path d="M44 50 l18 -10 h20" stroke="#54efd0" stroke-width="4" fill="none"/>
+<text x="96" y="48" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700" fill="#f5f8ff" text-anchor="start">Raybound</text>
+<text x="1156" y="46" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" fill="#b1bfd5" text-anchor="end">WebGPU    /    NVIDIA Tesla T4    /    Chrome 159    /    Windows</text>
+<rect x="44" y="72" width="1112" height="1" fill="#34435a"/>
+<text x="44" y="166" font-family="Arial, Helvetica, sans-serif" font-size="84" font-weight="700" fill="#54efd0" text-anchor="start">17.28×</text>
+<text x="379" y="155" font-family="Arial, Helvetica, sans-serif" font-size="44" font-weight="700" fill="#f5f8ff" text-anchor="start">faster ray intersections</text>
+<rect x="44" y="201" width="16" height="16" fill="#54efd0"/>
+<text x="70" y="216" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" fill="#f5f8ff" text-anchor="start">Raybound quadratic</text>
+<rect x="279" y="201" width="16" height="16" fill="#8fa2c1"/>
+<text x="305" y="216" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" fill="#f5f8ff" text-anchor="start">Slope only</text>
+<text x="1156" y="216" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" fill="#b1bfd5" text-anchor="end">Time (ms)</text>
+<text x="44" y="281" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#f5f8ff" text-anchor="start">Front</text>
+<rect x="144" y="255" width="24.715555555555554" height="16" fill="#54efd0"/>
+<text x="178.71555555555557" y="270" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#54efd0" text-anchor="start">0.83</text>
+<rect x="144" y="282" width="362.6933333333333" height="16" fill="#8fa2c1"/>
+<text x="516.6933333333334" y="297" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#b1bfd5" text-anchor="start">12.18</text>
+<text x="1156" y="284" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700" fill="#54efd0" text-anchor="end">14.67×</text>
+<text x="44" y="379" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#f5f8ff" text-anchor="start">Oblique</text>
+<rect x="144" y="353" width="33.053333333333335" height="16" fill="#54efd0"/>
+<text x="187.05333333333334" y="368" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#54efd0" text-anchor="start">1.11</text>
+<rect x="144" y="380" width="778.0933333333334" height="16" fill="#8fa2c1"/>
+<text x="932.0933333333334" y="395" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#b1bfd5" text-anchor="start">26.13</text>
+<text x="1156" y="382" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700" fill="#54efd0" text-anchor="end">23.54×</text>
+<text x="44" y="477" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#f5f8ff" text-anchor="start">Edge</text>
+<rect x="144" y="451" width="13.697777777777778" height="16" fill="#54efd0"/>
+<text x="167.6977777777778" y="466" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#54efd0" text-anchor="start">0.46</text>
+<rect x="144" y="478" width="236.73333333333335" height="16" fill="#8fa2c1"/>
+<text x="390.73333333333335" y="493" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#b1bfd5" text-anchor="start">7.95</text>
+<text x="1156" y="480" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700" fill="#54efd0" text-anchor="end">17.28×</text>
+<rect x="44" y="534" width="1112" height="1" fill="#34435a"/>
+<text x="44" y="570" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#f5f8ff" text-anchor="start">326 particles   /   480 × 360 rays per view   /   7 timed runs after warm-up</text>
+<text x="44" y="605" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" fill="#b1bfd5" text-anchor="start">Headline speedups use the median of three view ratios. Shorter bars mean less GPU time.</text>
+</svg>
